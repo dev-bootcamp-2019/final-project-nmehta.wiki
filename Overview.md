@@ -49,11 +49,13 @@ The application monitor for changes to the active account in metamask and will r
 2. cd [project directory]
 3. npm install
 4. Run ganache on port 8545
-4. Compile contracts: `npm run compile (this also runs solium lint)`
-5. Test contracts: `npx run truffle test`
-6. Migrate contracts: `npx runt truffle migrate --reset`
-7. Run lite-server: `npm run web`
-8. Test on http://localhost:3000
+5. Metmask connected to local ganache and configured at least 3 accounts (one for each role).
+6. Compile contracts: `npm run compile (this also runs solium lint)`
+7. Test contracts: `npx run truffle test`
+8. Migrate contracts: `npx runt truffle migrate --reset`
+9. Run lite-server: `npm run web`
+10. Test on http://localhost:3000
+
 
 
 
