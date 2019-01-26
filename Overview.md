@@ -1,5 +1,3 @@
-# final-project-nmehta
-
 This is the final project for the 2018-2019 Consensys Ethereum Developer Bootcamp.
 
 The project implements the Marketplace project as described in the final project overview document.
@@ -11,14 +9,14 @@ The main page for the app when running locally is `http://localhost:3000`
 
 They key functions of the dApp include:
 
-For an Administrator:
+**Administrator Role**
 - Add addresses to be assigned a Store Owner Role
 - View list of addresses that are assigned a role of Store Owner
 - View list of addressed that are assigned a role of Administrator
 
 An address cannot be assigned multiple roles (so they are either a Store Owner, Administrator, or Customer)
 
-For a Store Owner:
+**Store Owner**
 - Can create stores 
 - Can withdraw any sales balance from a store (if balance is > 0)
 - Can manage items for a store
@@ -26,7 +24,8 @@ For a Store Owner:
   * Update price and/or quantity for an existing item
   * Delete an existing item
 
-- For a Customer:
+**Customer**
+
 An address that is not explicitly an administrator or store owner, defaults to a customer role.
 
 - A customer can view the list of stores. 
@@ -35,15 +34,27 @@ An address that is not explicitly an administrator or store owner, defaults to a
 
 The application monitor for changes to the active account in metamask and will refresh itself up an address change. The refresh will then show the appropriate starting page for the address's role.
 
+***
+
 ### Prerequisites
 - Metmask 5.3.1
+- Ganache 1.2.3+
 - Google Chrome 71+
 - npm 6.5+
 - node 10.15+
 - Run on MacOS or VirtualBox VM Ubuntu 16.04
 
 ### Installation Steps
-1. git clone 
+1. git clone git@github.com:dev-bootcamp-2019/final-project-nmehta.git
+2. cd [project directory]
+3. npm install
+4. Run ganache on port 8545
+4. Compile contracts: `npm run compile (this also runs solium lint)`
+5. Test contracts: `npx run truffle test`
+6. Migrate contracts: `npx runt truffle migrate --reset`
+7. Run lite-server: `npm run web`
+8. Test on http://localhost:3000
+
 
 
 
