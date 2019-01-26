@@ -1,13 +1,16 @@
 I have written 5 tests with each test having multiple assertions. 
 The goal was to test the majority of the contract APIs to be used by the Marketplace dApp. 
 
+
 **Test:  add administrators**
 
 Tests functionality of assigning address to administrator role and checking for that condition
 
+
 **Test: create storeowner**
 
 Tests functionality of assigning address to store owner role and checking for that condition
+
 
 **Test: create/get stores**
 
